@@ -3,9 +3,12 @@
 from __future__ import annotations
 
 import csv
+import sys
 from pathlib import Path
 
-from src.train import ExperimentConfig, train_experiment
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from src.train import ExperimentConfig, train_experiment  # noqa: E402
 
 
 DIMENSIONS = (2, 5, 10, 20)
