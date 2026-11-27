@@ -1,7 +1,7 @@
 """
 Parameterized contractive cyclic nonlinear system family (Section 3.2 of the
 paper), constructed so that the root is guaranteed unique via the Banach
-fixed-point theorem (Section 3.4, Theorem 1).
+fixed-point theorem (Section 3.4, Proposition 1).
 
 Design:
     f_i(x) = x_i - eps * ( a_{i,1} sin(x_j) + a_{i,2} cos(x_k) ) - b_i
@@ -39,7 +39,7 @@ def F_eval(x, A, b):
 def generate_dataset(n, num_samples, seed, iterations=150):
     """Generate `num_samples` instances of the dimension-n system and their
     unique reference solutions x*, computed by `iterations` fixed-point
-    iterations starting from the zero vector (Section 3.4, Equation 10)."""
+    iterations starting from the zero vector (Section 3.4)."""
     rng = np.random.default_rng(seed)
     A = rng.uniform(0.5, 2.0, size=(num_samples, n, 2))
     b = rng.uniform(-1.0, 1.0, size=(num_samples, n))
