@@ -1,0 +1,4 @@
+# Versions used for the results reported in the manuscript
+numpy==2.5.3
+torch==2.15.0
+matplotlib==3.11.2
